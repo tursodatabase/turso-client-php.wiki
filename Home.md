@@ -1,5 +1,7 @@
 # libSQL PHP Extension
 
+![Turso Client PHP](https://github.com/tursodatabase/turso-client-php/assets/950181/f007cbca-02f7-46c4-a502-392484e76bc7)
+
 libSQL PHP Extension is a powerful database connectivity tool designed to seamlessly handle both local and remote connections, offering versatility and efficiency for your application's data management needs. With an intuitive interface and flexible configuration options, libSQL empowers developers to effortlessly integrate database operations into their PHP projects.
 
 ## Local Connection
@@ -18,4 +20,4 @@ With libSQL PHP Extension, developers can streamline database operations, ensuri
 
 ---
 
-Next read [Installation](Installation.md)
+Next read [Installation](Installation)
